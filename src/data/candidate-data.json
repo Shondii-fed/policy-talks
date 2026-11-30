@@ -1,0 +1,282 @@
+[
+  {
+    "id": "cand-01",
+    "name": "Elena Vance",
+    "role": "Incumbent",
+    "miniBio": "Former municipal budget analyst serving two terms on the city council, focused on transit modernization and small business grants.",
+    "districts": ["District 1", "23661", "23663"],
+    "policyPriorities": [
+      "Public Transit & Infrastructure",
+      "Small Business Support",
+      "Clean Energy & Grid Reliability",
+      "Affordable Housing"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-02",
+    "name": "Marcus Thorne",
+    "role": "Challenger",
+    "miniBio": "High school STEM educator and neighborhood association chair advocating for vocational training pipelines and property tax relief.",
+    "districts": ["District 1", "23661", "23669"],
+    "policyPriorities": [
+      "Public Education & Workforce Training",
+      "Tax Reform & Cost of Living",
+      "Public Safety & Community Policing",
+      "Small Business Support"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-03",
+    "name": "Sarah Jenkins",
+    "role": "Incumbent",
+    "miniBio": "Healthcare policy attorney and three-term representative specializing in maternal care access, coastal resilience, and veteran services.",
+    "districts": ["District 2", "23666", "23665"],
+    "policyPriorities": [
+      "Healthcare Access & Affordability",
+      "Coastal Resilience & Flood Mitigation",
+      "Veterans & Military Families",
+      "Public Education & Workforce Training"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-04",
+    "name": "David Morales",
+    "role": "Challenger",
+    "miniBio": "Civil engineer and port logistics consultant running on flood infrastructure upgrades, broadband expansion, and municipal transparency.",
+    "districts": ["District 1", "23661", "23663"],
+    "policyPriorities": [
+      "Coastal Resilience & Flood Mitigation",
+      "Public Transit & Infrastructure",
+      "Broadband & Digital Access",
+      "Tax Reform & Cost of Living"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-05",
+    "name": "Amara Okafor",
+    "role": "Incumbent",
+    "miniBio": "Pediatric nurse practitioner and community health board member focused on clinic accessibility and childcare subsidies.",
+    "districts": ["District 3", "23601", "23602"],
+    "policyPriorities": [
+      "Healthcare Access & Affordability",
+      "Affordable Housing",
+      "Public Education & Workforce Training",
+      "Senior Care & Accessibility"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-06",
+    "name": "Robert Miller",
+    "role": "Challenger",
+    "miniBio": "Retired Navy logistics officer and small hardware store owner prioritizing veteran transition programs and streamlined business licensing.",
+    "districts": ["District 2", "23666", "23669"],
+    "policyPriorities": [
+      "Veterans & Military Families",
+      "Small Business Support",
+      "Tax Reform & Cost of Living",
+      "Public Safety & Community Policing"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-07",
+    "name": "Linnea Chen",
+    "role": "Challenger",
+    "miniBio": "Urban planner and environmental researcher advocating for solar microgrids, stormwater parks, and walkable transit corridors.",
+    "districts": ["District 4", "23605", "23606"],
+    "policyPriorities": [
+      "Clean Energy & Grid Reliability",
+      "Coastal Resilience & Flood Mitigation",
+      "Public Transit & Infrastructure",
+      "Affordable Housing"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-08",
+    "name": "Caleb Washington",
+    "role": "Incumbent",
+    "miniBio": "Former public defender and two-term councilmember working on youth mentorship grants, mental health crisis response, and tenant protections.",
+    "districts": ["District 3", "23601", "23605"],
+    "policyPriorities": [
+      "Public Safety & Community Policing",
+      "Affordable Housing",
+      "Healthcare Access & Affordability",
+      "Public Education & Workforce Training"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-09",
+    "name": "Patricia Alvarez",
+    "role": "Incumbent",
+    "miniBio": "Telecommunications project manager focused on closing rural and urban fiber gaps and expanding senior digital literacy programs.",
+    "districts": ["District 4", "23602", "23606"],
+    "policyPriorities": [
+      "Broadband & Digital Access",
+      "Senior Care & Accessibility",
+      "Small Business Support",
+      "Public Education & Workforce Training"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-10",
+    "name": "Thomas Vance-Kerr",
+    "role": "Challenger",
+    "miniBio": "Commercial fisherman and marine conservation advocate pushing for shoreline bulkhead grants and waterfront zoning reform.",
+    "districts": ["District 2", "23663", "23665"],
+    "policyPriorities": [
+      "Coastal Resilience & Flood Mitigation",
+      "Small Business Support",
+      "Clean Energy & Grid Reliability",
+      "Tax Reform & Cost of Living"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-11",
+    "name": "Hannah Lindqvist",
+    "role": "Challenger",
+    "miniBio": "Community college workforce dean campaigning on tuition-free trade apprenticeships and modernized public transit routes to industrial parks.",
+    "districts": ["District 1", "23663", "23669"],
+    "policyPriorities": [
+      "Public Education & Workforce Training",
+      "Public Transit & Infrastructure",
+      "Broadband & Digital Access",
+      "Affordable Housing"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1598550874175-4d0ef436c909?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-12",
+    "name": "Derrick Brooks",
+    "role": "Incumbent",
+    "miniBio": "Retired fire battalion chief and neighborhood safety coordinator focused on emergency response times and flood drainage maintenance.",
+    "districts": ["District 2", "23665", "23666"],
+    "policyPriorities": [
+      "Public Safety & Community Policing",
+      "Coastal Resilience & Flood Mitigation",
+      "Veterans & Military Families",
+      "Senior Care & Accessibility"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-13",
+    "name": "Nadia Patel",
+    "role": "Challenger",
+    "miniBio": "Healthcare operations director advocating for sliding-scale urgent care centers, prescription cost caps, and senior transit shuttles.",
+    "districts": ["District 3", "23601", "23602"],
+    "policyPriorities": [
+      "Healthcare Access & Affordability",
+      "Senior Care & Accessibility",
+      "Public Transit & Infrastructure",
+      "Tax Reform & Cost of Living"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-14",
+    "name": "Gregory Hoffman",
+    "role": "Challenger",
+    "miniBio": "Certified public accountant and homeowner association treasurer campaigning on municipal spending audits and utility rate stabilization.",
+    "districts": ["District 4", "23605", "23606"],
+    "policyPriorities": [
+      "Tax Reform & Cost of Living",
+      "Clean Energy & Grid Reliability",
+      "Small Business Support",
+      "Senior Care & Accessibility"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-15",
+    "name": "Simone Baptiste",
+    "role": "Incumbent",
+    "miniBio": "Nonprofit housing developer and two-term representative championing mixed-income zoning, first-time buyer grants, and neighborhood broadband.",
+    "districts": ["District 1", "23661", "23665"],
+    "policyPriorities": [
+      "Affordable Housing",
+      "Broadband & Digital Access",
+      "Small Business Support",
+      "Clean Energy & Grid Reliability"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-16",
+    "name": "Kenneth Cho",
+    "role": "Challenger",
+    "miniBio": "Electrical grid engineer and military spouse running on resilient substation upgrades, veteran job placement, and STEM lab funding.",
+    "districts": ["District 2", "23666", "23669"],
+    "policyPriorities": [
+      "Clean Energy & Grid Reliability",
+      "Veterans & Military Families",
+      "Public Education & Workforce Training",
+      "Broadband & Digital Access"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-17",
+    "name": "Valerie Novak",
+    "role": "Challenger",
+    "miniBio": "Elder law paralegal and caregiver advocate focused on property tax freezes for retirees, home-health support, and ADA sidewalk upgrades.",
+    "districts": ["District 3", "23602", "23605"],
+    "policyPriorities": [
+      "Senior Care & Accessibility",
+      "Tax Reform & Cost of Living",
+      "Healthcare Access & Affordability",
+      "Public Transit & Infrastructure"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1548142813-c348350df52b?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-18",
+    "name": "Mateo Silva",
+    "role": "Incumbent",
+    "miniBio": "Former restaurant owner and downtown business association president focused on storefront revitalization, lighting safety, and bus frequency.",
+    "districts": ["District 4", "23601", "23606"],
+    "policyPriorities": [
+      "Small Business Support",
+      "Public Safety & Community Policing",
+      "Public Transit & Infrastructure",
+      "Tax Reform & Cost of Living"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1504257432389-52343af06ae3?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-19",
+    "name": "Brenda Gallagher",
+    "role": "Challenger",
+    "miniBio": "Retired Air Force civil engineer advocating for military family childcare access, coastal seawall repairs, and municipal fiber internet.",
+    "districts": ["District 1", "23663", "23665"],
+    "policyPriorities": [
+      "Veterans & Military Families",
+      "Coastal Resilience & Flood Mitigation",
+      "Broadband & Digital Access",
+      "Public Safety & Community Policing"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "cand-20",
+    "name": "Jalen Mercer",
+    "role": "Challenger",
+    "miniBio": "Youth sports director and social worker running on after-school enrichment funding, mental health counselors, and affordable starter homes.",
+    "districts": ["District 3", "23601", "23606"],
+    "policyPriorities": [
+      "Public Education & Workforce Training",
+      "Healthcare Access & Affordability",
+      "Affordable Housing",
+      "Public Safety & Community Policing"
+    ],
+    "portraitImage": "https://images.unsplash.com/photo-1513956589380-bad6acb9b9d4?auto=format&fit=crop&w=400&q=80"
+  }
+]
