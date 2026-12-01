@@ -8,18 +8,20 @@ const LoginScreen = () => {
     <div className='login-container'>
         <h2>Login</h2>
         <form>
-            <label>
+            <label htmlFor='username'>
                 Username:
                 <input
+                    id='username'
                     text='text'
                     value={username}
                     onChange={(e) => setUsername(e.target.value)}
                 />
             </label>
             <br />
-            <label>
+            <label htmlFor='password'>
                 Password:
                 <input
+                    id='password'
                     type='password'
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
