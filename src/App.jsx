@@ -1,9 +1,44 @@
 import './App.css'
+import candidateData from './data/candidateData.json'
+import { useState } from 'react'
+import { Routes, Route } from 'react-router'
+import Header from './components/Header'
+import NavBar from './components/NavBar'
+import WelcomeScreen from './components/WelcomeScreen'
+import LoginScreen from './components/LoginScreen'
+import PolicyAddressForm from './components/PolicyAddressForm'
+import VoterDashboard from './components/VoterDashboard'
+import PoliticianCard from './components/PoliticianCard'
+import PoliticianList from './components/PoliticianList'
+import Footer from './components/Footer'
 
 function App() {
-
+    const [policyChoice, setPolicyChoice] = useState(['', '', '', '', ''])
+    const [zipcode, setZipcode] = useState('')
   return (
     <>
+      <Routes>
+        <Header />
+        <NavBar />
+        <Route path="/welcome" element={<WelcomeScreen />} />
+        <Route path="/login" element={<LoginScreen />} />
+        <Route path="/policy-address-form" element={<PolicyAddressForm 
+          policyChoice={policyChoice}
+          setPolicyChoice={setPolicyChoice}
+          zipcode={zipcode}
+          setZipcode={setZipcode}
+          candidateData={candidateData}/>} 
+        />
+        <Route path="/" element={<VoterDashboard />} />
+        <Route path="/politician-card" element={<PoliticianCard 
+          policyChoice={policyChoice}
+          candidateData={candidateData}/>} 
+        />
+        <Route path="/politician-list" element={<PoliticianList 
+          candidateData={candidateData}/>} 
+        />
+        <Footer />
+      </Routes>
     </>
   )
 }

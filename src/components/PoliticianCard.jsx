@@ -1,6 +1,11 @@
-import candidateData from '../data/candidateData.json'
+import { getPolicyMatch } from '../utils/getPolicyMatch'
 
-const PoliticianCard = () => {
+const PoliticianCard = ({ candidateData, policyChoice }) => {
+    const { percent, matchedPolicies } = getPolicyMatch(
+        policyChoice, 
+        candidateData.policyPriorities
+    )
+
   return (
     <section>
         <img 
@@ -21,9 +26,9 @@ const PoliticianCard = () => {
         
         <h4>Match Percent:</h4>
         <p>
-            The {candidateData.role} holds a {/*matchPercent*/}. {candidateData.name} and you have these policies in common:</p>
+            The {candidateData.role} holds a {percent}. {candidateData.name} and you have these policies in common: {matchedPolicies.join(", ")}</p>
         
-        <p>{/*matchPercent*/}</p>
+        <p>{percent}</p>
     </section>
   )
 }

@@ -1,11 +1,9 @@
 import { getUniquePolicies } from "../utils/policyHelper"
-import candidateData from "../data/candidateData.json"
-import { useState } from "react"
 
-const PolicyAddressForm = () => {
+const PolicyAddressForm = ({ 
+    policyChoice, setPolicyChoice, zipcode, setZipcode, candidateData }) => {
+    
     const uniquePolicies = getUniquePolicies(candidateData)
-    const [policyChoice, setPolicyChoice] = useState(['', '', '', '', ''])
-    const [zipcode, setZipcode] = useState('')
 
     const handlePolicyChange = (i, value) => {
         setPolicyChoice((prev) => 
