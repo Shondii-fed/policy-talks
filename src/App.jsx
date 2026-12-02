@@ -30,7 +30,11 @@ function App() {
           setZipcode={setZipcode}
           candidateData={candidateData}/>} 
         />
-        <Route path="/dashboard" element={<VoterDashboard />} />
+        <Route path="/dashboard" element={<VoterDashboard 
+          policyChoice={policyChoice}
+          zipcode={zipcode}
+          candidateData={candidateData}
+        />} />
         <Route path="/politician-list" element={<PoliticianList 
           policyChoice={policyChoice}
           zipcode={zipcode}

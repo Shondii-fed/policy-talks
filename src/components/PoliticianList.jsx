@@ -32,7 +32,7 @@ const PoliticianList = ({ policyChoice = [], zipcode = '', candidateData = [] })
         chosenCandidates.map((candidate) => (
           <div className='politician-container' key={candidate.id}>
             <img src={candidate.portraitImage} alt={`Portrait of ${candidate.name}.`} />
-            <h3>{candidate.name}</h3>
+            <h3 Link to={`/politician-card/${candidate.id}`}>{candidate.name}</h3>
             <p>{candidate.matchedPolicies[0]}</p>
             <p>{candidate.percent}%</p>
             <Link className='candidate-link' to={`/politician-card/${candidate.id}`}>
