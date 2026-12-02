@@ -1,9 +1,49 @@
+import { Link } from 'react-router'
+import { getPolicyMatch } from '../utils/getPolicyMatch'
 
-const PoliticianList = () => {
-  return (
-    <div>
+const PoliticianList = ({ policyChoice = [], zipcode = '', candidateData = [] }) => {
+  const activePolicies = policyChoice.filter(Boolean)
+
+  const chosenCandidates = candidateData
+    .filter((candidate) => candidate.districts.includes(zipcode))
+    .map((candidate) => {
+      const { percent, matchedPolicies } = getPolicyMatch(
+        activePolicies, candidate.policyPriorities)
       
-    </div>
+      return { ...candidate, percent, matchedPolicies }
+    })
+    .filter((candidate) => candidate.percent > 0)
+    .sort((a, b) => b.percent - a.percent)
+
+  return (
+    <section className='politician-list-container'>
+      
+      <p>
+        <strong>
+          Here are the candidates that best align with your chosen policies:
+        </strong>
+      </p>
+      
+      {chosenCandidates.length === 0 ? (
+        <p>
+          No matching candidates found for Zipcode {zipcode || "entered"}. Try adjusting your Zipcode or policy selections.
+        </p>  
+      ) : (
+        chosenCandidates.map((candidate) => (
+          <div className='politician-container' key={candidate.id}>
+            <img src={candidate.portraitImage} alt={`Portrait of ${candidate.name}.`} />
+            <h3>{candidate.name}</h3>
+            <p>{candidate.matchedPolicies[0]}</p>
+            <p>{candidate.percent}%</p>
+            <Link className='candidate-link' to={`/politician-card/${candidate.id}`}>
+              View Candidate Profile
+            </Link>
+          </div>
+        ))  
+      )}
+      
+      <p><strong>End of candidate results.</strong></p>
+    </section>
   )
 }
 

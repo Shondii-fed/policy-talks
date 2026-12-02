@@ -1,4 +1,4 @@
-import { getUniquePolicies } from "../utils/policyHelper"
+import { getUniquePolicies } from "../utils/getUniquePolicies"
 
 const PolicyAddressForm = ({ 
     policyChoice, setPolicyChoice, zipcode, setZipcode, candidateData }) => {

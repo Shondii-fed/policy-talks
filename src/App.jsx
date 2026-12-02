@@ -17,10 +17,11 @@ function App() {
     const [zipcode, setZipcode] = useState('')
   return (
     <>
+      <Header />
+      <NavBar />
+
       <Routes>
-        <Header />
-        <NavBar />
-        <Route path="/welcome" element={<WelcomeScreen />} />
+        <Route path="/" element={<WelcomeScreen />} />
         <Route path="/login" element={<LoginScreen />} />
         <Route path="/policy-address-form" element={<PolicyAddressForm 
           policyChoice={policyChoice}
@@ -29,16 +30,19 @@ function App() {
           setZipcode={setZipcode}
           candidateData={candidateData}/>} 
         />
-        <Route path="/" element={<VoterDashboard />} />
-        <Route path="/politician-card" element={<PoliticianCard 
+        <Route path="/dashboard" element={<VoterDashboard />} />
+        <Route path="/politician-list" element={<PoliticianList 
+          policyChoice={policyChoice}
+          zipcode={zipcode}
+          candidateData={candidateData}/>} 
+        />
+        <Route path="/politician-card/:id" element={<PoliticianCard 
           policyChoice={policyChoice}
           candidateData={candidateData}/>} 
         />
-        <Route path="/politician-list" element={<PoliticianList 
-          candidateData={candidateData}/>} 
-        />
-        <Footer />
       </Routes>
+      
+      <Footer />
     </>
   )
 }
