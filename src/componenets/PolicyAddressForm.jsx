@@ -12,7 +12,6 @@ const PolicyAddressForm = () => {
             prev.map((item, index) => (index === i ? value : item))
         )
     }
-    
     return (
     <form>
         <p>Welcome back, User!</p>
