@@ -64,7 +64,7 @@ const LoginScreen = ({ isNewUser = false }) => {
 
         <p>
             {isNewUser ? (
-                <>Already have an account? <Link to='/login'>Log in</Link></>
+                <>Already have an account? <Link to='/login'>Login</Link></>
             ) : (
                 <>First time here? <Link to='/register'>Create an account</Link></>
             )}

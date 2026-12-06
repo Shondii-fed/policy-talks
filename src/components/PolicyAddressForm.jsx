@@ -1,17 +1,41 @@
 import { getUniquePolicies } from "../utils/getUniquePolicies"
+import { useNavigate } from 'react-router'
 
 const PolicyAddressForm = ({ 
     policyChoice, setPolicyChoice, zipcode, setZipcode, candidateData }) => {
     
     const uniquePolicies = getUniquePolicies(candidateData)
+    const navigate = useNavigate()
 
     const handlePolicyChange = (i, value) => {
         setPolicyChoice((prev) => 
             prev.map((item, index) => (index === i ? value : item))
         )
     }
+
+    const handleSubmit = (e) => {
+        e.preventDefault()
+
+        if (!policyChoice.some(Boolean)) {
+            alert('Please select at least one policy priority.')
+            return
+        }
+
+        if (zipcode.length !== 5) {
+            alert('Please enter a valid 5-digit zipcode.')
+            return
+        }
+
+        navigate('/dashboard')
+    }
+
+    const handleReset = () => {
+        setPolicyChoice(['', '', '', '', ''])
+        setZipcode('')
+    }
+
     return (
-    <form>
+    <form onSubmit={handleSubmit} onReset={handleReset}>
         <p>Welcome back, User!</p>
         <br />
         <p>What are your top 5 policies that you want addressed?</p>
@@ -51,6 +75,8 @@ const PolicyAddressForm = ({
             placeholder='23601'
             required
         />
+        <button type='submit'>Find My Politicians</button>
+        <button type='reset'>Reset</button>
     </form>
   )
 }

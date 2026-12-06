@@ -22,7 +22,8 @@ function App() {
 
       <Routes>
         <Route path="/" element={<WelcomeScreen />} />
-        <Route path="/login" element={<LoginScreen />} />
+        <Route path="/login" element={<LoginScreen isNewUser={false} />} />
+        <Route path="/register" element={<LoginScreen isNewUser={true} />} />
         <Route path="/policy-address-form" element={<PolicyAddressForm 
           policyChoice={policyChoice}
           setPolicyChoice={setPolicyChoice}
