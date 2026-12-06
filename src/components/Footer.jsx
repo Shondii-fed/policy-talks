@@ -2,7 +2,7 @@ const Footer = () => {
   return (
     <div className='footer-container'>
         <footer className='footer'>
-            {`&copy;${new Date().getFullYear()} Policy Talks`}
+            {`${new Date().getFullYear()} Policy Talks`}
         </footer>
     </div>
   )
