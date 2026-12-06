@@ -1,36 +1,75 @@
 import { useState } from 'react'
+import { Link, useNavigate } from 'react-router'
 
-const LoginScreen = () => {
+const LoginScreen = ({ isNewUser = false }) => {
     const [username, setUsername] = useState('')
     const [password, setPassword] = useState('')
+    const [confirmPassword, setConfirmPassword] = useState('')
+    const navigate = useNavigate()
+
+    const handleSubmit = (e) => {
+        e.preventDefault()
+
+        if (isNewUser && password !== confirmPassword) {
+            alert('Passwords do not match')
+            return
+        }
+        navigate(isNewUser ? '/policy-address-form' : '/dashboard')
+    }
 
   return (
-    <div className='login-container'>
-        <h2>Login</h2>
-        <form>
+    <main className='login-container'>
+        <h2>{isNewUser ? 'Create Account' : 'Welcome Back'}</h2>
+        <form onSubmit={handleSubmit}>
             <label htmlFor='username'>
-                Username:
-                <input
-                    id='username'
-                    text='text'
-                    value={username}
-                    onChange={(e) => setUsername(e.target.value)}
-                />
+                {isNewUser ? 'New Username' : 'Username'}
             </label>
+            <input
+                id='username'
+                text='text'
+                value={username}
+                onChange={(e) => setUsername(e.target.value)}
+                required
+            />
             <br />
             <label htmlFor='password'>
-                Password:
-                <input
-                    id='password'
-                    type='password'
-                    value={password}
-                    onChange={(e) => setPassword(e.target.value)}
-                />
+                {isNewUser ? 'New Password' : 'Password'}
             </label>
+            <input
+                id='password'
+                type='password'
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                required
+            />
             <br />
-            <nav><p>New User?</p></nav>
+            {isNewUser && (
+            <>
+                <label htmlFor='confirm-password'>
+                    Confirm New Password
+                </label>
+                <input
+                    id='confirm-password'
+                    type='password'
+                    value={confirmPassword}
+                    onChange={(e) => setConfirmPassword(e.target.value)}
+                    required
+                />                
+            </>
+            )}
+            <button type='submit'>
+                {isNewUser ? 'Create Account' : 'Login'}
+            </button>
         </form>
-    </div>
+
+        <p>
+            {isNewUser ? (
+                <>Already have an account? <Link to='/login'>Log in</Link></>
+            ) : (
+                <>First time here? <Link to='/register'>Create an account</Link></>
+            )}
+        </p>
+    </main>
   )
 }
 
