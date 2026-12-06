@@ -32,7 +32,7 @@ const VoterDashboard = ({ policyChoice = [], zipcode = '', candidateData = [] })
         return list.slice(0, limit).map((candidate) => (
           <div className='politician-container' key={candidate.id}>
             <img src={candidate.portraitImage} alt={`Portrait of ${candidate.name}.`} />
-            <h3 Link to={`/politician-card/${candidate.id}`}>{candidate.name}</h3>
+            <h3><Link to={`/politician-card/${candidate.id}`}>{candidate.name}</Link></h3>
             <p>{candidate.matchedPolicies[0]}</p>
             <p>{candidate.percent}%</p>
           </div>
