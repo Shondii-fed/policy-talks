@@ -1,34 +1,50 @@
 import { getPolicyMatch } from '../utils/getPolicyMatch'
+import { Link, useParams } from 'react-router'
 
 const PoliticianCard = ({ candidateData, policyChoice }) => {
+    const { id } = useParams()
+    const candidate = candidateData.find((candidate) => candidate.id === id)
+
+    if (!candidate) {
+        return (
+            <section>
+                <p>Candidate not found.</p>
+                <Link to='/politician-list'>Back to Politician List</Link>
+            </section>
+        )
+    }
+    
+    const activePolicies = policyChoice.filter(Boolean)
     const { percent, matchedPolicies } = getPolicyMatch(
-        policyChoice, 
-        candidateData.policyPriorities
+        activePolicies, 
+        candidate.policyPriorities
     )
 
   return (
     <section>
         <img 
-            src={candidateData.portraitImage} 
-            alt={`${candidateData.role} ${candidateData.name} portrait.`}
+            src={candidate.portraitImage} 
+            alt={`${candidate.role} ${candidate.name} portrait.`}
         />
-        <h3>{candidateData.name}</h3>
+        <h3>{candidate.name}</h3>
         
         <h4>Mini Bio:</h4>
-        <p>{candidateData.miniBio}</p>
+        <p>{candidate.miniBio}</p>
         
         <h4>Policies:</h4>
         <ul>
-            {candidateData.policyPriorities.map((policy) => (
+            {candidate.policyPriorities.map((policy) => (
                 <li key={policy}>{policy}</li>
             ))}
         </ul>
         
         <h4>Match Percent:</h4>
         <p>
-            The {candidateData.role} holds a {percent}. {candidateData.name} and you have these policies in common: {matchedPolicies.join(", ")}</p>
+            The {candidate.role} holds a {percent}% match. {candidate.name} and you have these policies in common: {' '}
+            {matchedPolicies.length > 0 ? matchedPolicies.join(', ') : 'None'}
+        </p>
         
-        <p>{percent}</p>
+        <p>{percent}%</p>
     </section>
   )
 }
