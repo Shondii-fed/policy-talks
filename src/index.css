@@ -1,0 +1,44 @@
+/* VARIABLES FOR COLOR PALETTE AND FONT */
+:root {
+    --color-primary: #0F2C59; /* primary headings, primary buttons, active links */
+    --color-primary-hover: #173F7D; /* hover primary companion */
+    --color-accent: #F5A623; /* Match percentages, highlighted policy tags, active step indicators, hover accents */
+    --color-accent-soft: #FEF3C7; 
+    --color-crimson: #C81E1E; /* for errors, destructive actions, subtle decorative dividers */
+    --color-bg: #F9F8F6; /* main app background color */
+    --color-surface: #FFFFFF; /* VoterDashboard candidate cards, PolicyAddressForm container, PoliticianCard bio box */
+    --color-text: #111827; /* Body copy, candidate names, form labels */
+    --color-text-muted: #6B7280; /* Secondary labels, card borders */
+    --color-border: #E5E7EB; /* Disabled policy dropdown options */
+    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,    Ubuntu, Cantarell, sans-serif;
+}
+
+body {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: var(--font-sans);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+}
+
+p {
+    font-size: 1rem;
+}
+
+button {
+    padding: 0.6em 0.8em;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-primary);
+    color: var(--color-bg);
+    border-radius: .8em;
+}
+
+button:hover {
+    background-color: var(--color-primary-hover);
+    scale: calc(105%);
+    font: 900;
+    box-shadow: .1em .1em .3em black;
+}

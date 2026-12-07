@@ -15,10 +15,15 @@ import Footer from './components/Footer'
 function App() {
     const [policyChoice, setPolicyChoice] = useState(['', '', '', '', ''])
     const [zipcode, setZipcode] = useState('')
+
+  const handleLogout = () => {
+    setPolicyChoice(['', '', '', '', ''])
+    setZipcode('')
+  }
   return (
     <>
       <Header />
-      <NavBar />
+      <NavBar handleLogout={handleLogout}/>
 
       <Routes>
         <Route path="/" element={<WelcomeScreen />} />

@@ -75,8 +75,10 @@ const PolicyAddressForm = ({
             placeholder='23601'
             required
         />
-        <button type='submit'>Find My Politicians</button>
-        <button type='reset'>Reset</button>
+        <div className='button-container'>
+            <button type='submit'>Find My Politicians</button>
+            <button type='reset'>Reset</button>
+        </div>
     </form>
   )
 }
