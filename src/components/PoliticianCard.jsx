@@ -1,5 +1,6 @@
 import { getPolicyMatch } from '../utils/getPolicyMatch'
 import { Link, useParams } from 'react-router'
+import styles from './PoliticianCard.module.css'
 
 const PoliticianCard = ({ candidateData, policyChoice }) => {
     const { id } = useParams()
@@ -21,8 +22,9 @@ const PoliticianCard = ({ candidateData, policyChoice }) => {
     )
 
   return (
-    <section>
+    <section className={styles.politicianCardContainer}>
         <img 
+            className={styles.politicianCardImage}
             src={candidate.portraitImage} 
             alt={`${candidate.role} ${candidate.name} portrait.`}
         />
@@ -32,7 +34,7 @@ const PoliticianCard = ({ candidateData, policyChoice }) => {
         <p>{candidate.miniBio}</p>
         
         <h4>Policies:</h4>
-        <ul>
+        <ul className={styles.politicianCardPolicyList}>
             {candidate.policyPriorities.map((policy) => (
                 <li key={policy}>{policy}</li>
             ))}
@@ -44,7 +46,7 @@ const PoliticianCard = ({ candidateData, policyChoice }) => {
             {matchedPolicies.length > 0 ? matchedPolicies.join(', ') : 'None'}
         </p>
         
-        <p>{percent}%</p>
+        <p className={styles.politicianCardPercent}>{percent}%</p>
     </section>
   )
 }

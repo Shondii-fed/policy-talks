@@ -30,63 +30,65 @@ function App() {
   const showHeaderAndNav = location.pathname !== '/'
 
   return (
+    
     <>
       {showHeaderAndNav && (
-        <>
+        <div className='sticky-top'>
           <Header />
           <NavBar handleLogout={handleLogout}/>
-        </>
+        </div>
       )}
-      <Routes>
-        <Route path="/" element={<WelcomeScreen />} />
-        <Route path="/login" element={
-          <LoginScreen 
-            isNewUser={false} 
-            username={username}
-            setUsername={setUsername}
-            password={password}
-            setPassword={setPassword}
-            confirmPassword={confirmPassword}
-            setConfirmPassword={setConfirmPassword} 
-          />} 
-        />
-        <Route path="/register" element={
-          <LoginScreen 
-            isNewUser={true}
-            username={username}
-            setUsername={setUsername}
-            password={password}
-            setPassword={setPassword}
-            confirmPassword={confirmPassword}
-            setConfirmPassword={setConfirmPassword}            
-          />} 
-        />
-        <Route path="/policy-address-form" element={
-          <PolicyAddressForm
+      <main className='main-content'>
+        <Routes>
+          <Route path="/" element={<WelcomeScreen />} />
+          <Route path="/login" element={
+            <LoginScreen 
+              isNewUser={false} 
+              username={username}
+              setUsername={setUsername}
+              password={password}
+              setPassword={setPassword}
+              confirmPassword={confirmPassword}
+              setConfirmPassword={setConfirmPassword} 
+            />} 
+          />
+          <Route path="/register" element={
+            <LoginScreen 
+              isNewUser={true}
+              username={username}
+              setUsername={setUsername}
+              password={password}
+              setPassword={setPassword}
+              confirmPassword={confirmPassword}
+              setConfirmPassword={setConfirmPassword}            
+            />} 
+          />
+          <Route path="/policy-address-form" element={
+            <PolicyAddressForm
+              policyChoice={policyChoice}
+              setPolicyChoice={setPolicyChoice}
+              zipcode={zipcode}
+              setZipcode={setZipcode}
+              candidateData={candidateData}
+              username={username}
+            />} 
+          />
+          <Route path="/dashboard" element={<VoterDashboard 
             policyChoice={policyChoice}
-            setPolicyChoice={setPolicyChoice}
             zipcode={zipcode}
-            setZipcode={setZipcode}
             candidateData={candidateData}
-            username={username}
-          />} 
-        />
-        <Route path="/dashboard" element={<VoterDashboard 
-          policyChoice={policyChoice}
-          zipcode={zipcode}
-          candidateData={candidateData}
-        />} />
-        <Route path="/politician-list" element={<PoliticianList 
-          policyChoice={policyChoice}
-          zipcode={zipcode}
-          candidateData={candidateData}/>} 
-        />
-        <Route path="/politician-card/:id" element={<PoliticianCard 
-          policyChoice={policyChoice}
-          candidateData={candidateData}/>} 
-        />
-      </Routes>
-      
+          />} />
+          <Route path="/politician-list" element={<PoliticianList 
+            policyChoice={policyChoice}
+            zipcode={zipcode}
+            candidateData={candidateData}/>} 
+          />
+          <Route path="/politician-card/:id" element={<PoliticianCard 
+            policyChoice={policyChoice}
+            candidateData={candidateData}/>} 
+          />
+        </Routes>  
+      </main>
       <Footer />
     </>
   )
