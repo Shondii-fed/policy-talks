@@ -1,11 +1,15 @@
-import { useState } from 'react'
 import { Link, useNavigate } from 'react-router'
 import styles from './LoginScreen.module.css'
 
-const LoginScreen = ({ isNewUser = false }) => {
-    const [username, setUsername] = useState('')
-    const [password, setPassword] = useState('')
-    const [confirmPassword, setConfirmPassword] = useState('')
+const LoginScreen = ({ 
+    isNewUser = false, 
+    username, 
+    setUsername, 
+    password, 
+    setPassword, 
+    confirmPassword, 
+    setConfirmPassword
+}) => {
     const navigate = useNavigate()
 
     const handleSubmit = (e) => {

@@ -34,6 +34,7 @@ body {
 }
 
 header {
+    position: sticky;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -82,9 +83,9 @@ p {
 }
 
 nav {
-    display: inline-flex;
+    display: flex;
     position: sticky;
-    flex-direction: column;
+    justify-content: space-evenly;
 }
 
 form {
