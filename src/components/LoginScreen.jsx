@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router'
+import styles from './LoginScreen.module.css'
 
 const LoginScreen = ({ isNewUser = false }) => {
     const [username, setUsername] = useState('')
@@ -18,7 +19,7 @@ const LoginScreen = ({ isNewUser = false }) => {
     }
 
   return (
-    <main className='login-container'>
+    <main className={styles.loginContainer}>
         <h2>{isNewUser ? 'Create Account' : 'Welcome Back'}</h2>
         <form onSubmit={handleSubmit}>
             <label htmlFor='username'>
@@ -57,9 +58,11 @@ const LoginScreen = ({ isNewUser = false }) => {
                 />                
             </>
             )}
-            <button type='submit'>
-                {isNewUser ? 'Create Account' : 'Login'}
-            </button>
+            <div className={styles.loginBtnContainer}>
+                <button type='submit'>
+                    {isNewUser ? 'Create Account' : 'Login'}
+                </button>
+            </div>
         </form>
 
         <p>
