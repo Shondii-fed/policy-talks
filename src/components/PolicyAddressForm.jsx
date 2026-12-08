@@ -36,10 +36,8 @@ const PolicyAddressForm = ({
 
     return (
     <form onSubmit={handleSubmit} onReset={handleReset}>
-        <p>Welcome back, User!</p>
-        <br />
+        <h3>Welcome back, User!</h3>
         <p>What are your top 5 policies that you want addressed?</p>
-        <br />
         {policyChoice.map((selectedPolicy, i) => (
             <div key={i}>
                 <label htmlFor={`policy-${i}`}>Policy {i + 1}</label>
@@ -61,7 +59,6 @@ const PolicyAddressForm = ({
                 </select>
             </div>
         ))}
-        <br />
         <label htmlFor='voter-zip'>
             Enter Zipcode:
         </label>

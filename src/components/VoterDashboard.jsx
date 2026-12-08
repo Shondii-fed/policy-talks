@@ -46,14 +46,10 @@ const VoterDashboard = ({ policyChoice = [], zipcode = '', candidateData = [] })
         </p>
         <p>{voterDistrict}</p>
         
-        <br />
-        
         <p>
             <strong>Here is your Polling Station:</strong>
         </p>
         <p>{voterPollingStation}</p>
-        
-        <br />
 
         <p>
             <strong>
@@ -62,11 +58,9 @@ const VoterDashboard = ({ policyChoice = [], zipcode = '', candidateData = [] })
         </p>
 
         {chosenCandidatesList(challengers, 3)}
-            <Link className='candidate-list' to='/politician-list'>
+            <Link className='link' to='/politician-list'>
                 ...more
             </Link>
-
-        <br />
 
         <p>
             <strong>
@@ -74,7 +68,7 @@ const VoterDashboard = ({ policyChoice = [], zipcode = '', candidateData = [] })
             </strong>
         </p>
         {chosenCandidatesList(incumbents, 3)}
-        <Link className='candidate-list' to='/politician-list'>
+        <Link className='link' to='/politician-list'>
             ...more
         </Link>
     </section>

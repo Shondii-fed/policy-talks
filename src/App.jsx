@@ -1,7 +1,7 @@
 import './App.css'
 import candidateData from './data/candidateData.json'
 import { useState } from 'react'
-import { Routes, Route } from 'react-router'
+import { Routes, Route, useLocation } from 'react-router'
 import Header from './components/Header'
 import NavBar from './components/NavBar'
 import WelcomeScreen from './components/WelcomeScreen'
@@ -13,18 +13,25 @@ import PoliticianList from './components/PoliticianList'
 import Footer from './components/Footer'
 
 function App() {
-    const [policyChoice, setPolicyChoice] = useState(['', '', '', '', ''])
-    const [zipcode, setZipcode] = useState('')
+  const [policyChoice, setPolicyChoice] = useState(['', '', '', '', ''])
+  const [zipcode, setZipcode] = useState('')
 
   const handleLogout = () => {
     setPolicyChoice(['', '', '', '', ''])
     setZipcode('')
   }
+
+  const location = useLocation()
+  const showHeaderAndNav = location.pathname !== '/'
+
   return (
     <>
-      <Header />
-      <NavBar handleLogout={handleLogout}/>
-
+      {showHeaderAndNav && (
+        <>
+          <Header />
+          <NavBar handleLogout={handleLogout}/>
+        </>
+      )}
       <Routes>
         <Route path="/" element={<WelcomeScreen />} />
         <Route path="/login" element={<LoginScreen isNewUser={false} />} />
