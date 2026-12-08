@@ -124,7 +124,6 @@ button {
 
 button:hover {
     background-color: var(--color-primary-hover);
-    font-weight: 800;
     color: var(--color-accent);
     box-shadow: .1em .1em .3em black;
 }

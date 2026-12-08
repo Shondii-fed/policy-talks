@@ -1,0 +1,39 @@
+.welcomeContainer {
+    text-align: center;
+}
+
+@keyframes slidDownFromTop {
+    0% {
+        opacity: 0;
+        transform: translateY(-100vh);
+    }
+    70% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.policyLogo {
+    width: 20em;
+    height: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+    animation: slidDownFromTop 2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+
+}
+
+.btnGroup {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .policyLogo {
+        animation: none;
+        transition: none;
+    }
+}
