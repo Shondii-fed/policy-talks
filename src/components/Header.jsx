@@ -1,7 +1,9 @@
+import policyTextLogo from '../assets/Policy Text Logo.png'
+
 const Header = () => {
   return (
     <header className='header-container'>
-        <h1 className='header'>Policy Talks</h1>
+        <img className='text-logo' src={policyTextLogo} alt="Policy Talks Text Logo" width='400px'/>
     </header>
   )
 }

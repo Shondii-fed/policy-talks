@@ -26,9 +26,20 @@ body {
 }
 
 header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 3.5em;
     margin-bottom: 1em;
     background-color: var(--color-primary);
     border-bottom: .2em solid var(--color-accent);
+}
+
+.text-logo {
+    position: static;
+    height: 20em;
+    width: auto;
+    display: block;
 }
 
 footer {
