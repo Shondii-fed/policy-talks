@@ -30,24 +30,28 @@ const VoterDashboard = ({ policyChoice = [], zipcode = '', candidateData = [] })
             return <p>No matching candidates found.</p>
         }
             
-        return list.slice(0, limit).map((candidate) => (
-          <div className={styles.dashboardPoliticianContainer} key={candidate.id}>
-            <img
-                className={styles.dashboardPoliticianImage} 
-                src={candidate.portraitImage} 
-                alt={`Portrait of ${candidate.name}.`} />
-            <h3>
-                <Link
-                    className={styles.dashboardPoliticianNameLink} 
-                    to={`/politician-card/${candidate.id}`}
-                >
-                    {candidate.name}
-                </Link>
-            </h3>
-            <p>{candidate.matchedPolicies[0]}</p>
-            <p className={styles.dashboardPoliticianPercent}>{candidate.percent}%</p>
-          </div>
-        ))
+        return (
+            <div className={styles.dashboardGrid}>
+                {list.slice(0, limit).map((candidate) => (
+                    <div className={styles.dashboardPoliticianContainer} key={candidate.id}>
+                        <img
+                            className={styles.dashboardPoliticianImage} 
+                            src={candidate.portraitImage} 
+                            alt={`Portrait of ${candidate.name}.`} />
+                        <h3>
+                            <Link
+                                className={styles.dashboardPoliticianNameLink} 
+                                to={`/politician-card/${candidate.id}`}
+                            >
+                                {candidate.name}
+                            </Link>
+                        </h3>
+                        <p>{candidate.matchedPolicies[0]}</p>
+                        <p className={styles.dashboardPoliticianPercent}>{candidate.percent}%</p>
+                    </div>
+                ))}
+            </div>
+        )
     }
     
     return (
@@ -69,9 +73,11 @@ const VoterDashboard = ({ policyChoice = [], zipcode = '', candidateData = [] })
         </p>
 
         {chosenCandidatesList(challengers, 3)}
+        {challengers.length > 3 && (
             <Link className={`${styles.dashboardLink} link`} to='/politician-list'>
                 ...more
             </Link>
+        )}
 
         <p>
             <strong>
@@ -79,9 +85,12 @@ const VoterDashboard = ({ policyChoice = [], zipcode = '', candidateData = [] })
             </strong>
         </p>
         {chosenCandidatesList(incumbents, 3)}
-        <Link className={`${styles.dashboardLink} link`} to='/politician-list'>
-            ...more
-        </Link>
+        {incumbents.length > 3 && (
+            <Link className={`${styles.dashboardLink} link`} to='/politician-list'>
+                ...more
+            </Link>
+        )} 
+        
     </section>
   )
 }
