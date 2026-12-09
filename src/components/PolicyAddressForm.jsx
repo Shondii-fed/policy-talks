@@ -1,8 +1,9 @@
 import { getUniquePolicies } from "../utils/getUniquePolicies"
 import { useNavigate } from 'react-router'
+import styles from './PolicyAddressForm.module.css'
 
 const PolicyAddressForm = ({ 
-    policyChoice, setPolicyChoice, zipcode, setZipcode, candidateData }) => {
+    policyChoice, setPolicyChoice, zipcode, setZipcode, candidateData, username }) => {
     
     const uniquePolicies = getUniquePolicies(candidateData)
     const navigate = useNavigate()
@@ -35,11 +36,9 @@ const PolicyAddressForm = ({
     }
 
     return (
-    <form onSubmit={handleSubmit} onReset={handleReset}>
-        <p>Welcome back, User!</p>
-        <br />
-        <p>What are your top 5 policies that you want addressed?</p>
-        <br />
+    <form className={styles.policyFormContainer} onSubmit={handleSubmit} onReset={handleReset}>
+        <h3>Welcome back, {username?.trim() || 'User'}!</h3>
+        <p className={styles.policyFormQuestion}>What are your top 5 policies that you want addressed?</p>
         {policyChoice.map((selectedPolicy, i) => (
             <div key={i}>
                 <label htmlFor={`policy-${i}`}>Policy {i + 1}</label>
@@ -61,11 +60,11 @@ const PolicyAddressForm = ({
                 </select>
             </div>
         ))}
-        <br />
         <label htmlFor='voter-zip'>
             Enter Zipcode:
         </label>
         <input
+            className={styles.policyFormZipcode}
             id='voter-zip'
             type='text'
             inputMode='numeric'
@@ -75,8 +74,10 @@ const PolicyAddressForm = ({
             placeholder='23601'
             required
         />
-        <button type='submit'>Find My Politicians</button>
-        <button type='reset'>Reset</button>
+        <div className={styles.policyFormBtnContainer}>
+            <button type='submit'>Find My Politicians</button>
+            <button type='reset'>Reset</button>
+        </div>
     </form>
   )
 }

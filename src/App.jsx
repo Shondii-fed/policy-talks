@@ -1,7 +1,7 @@
 import './App.css'
 import candidateData from './data/candidateData.json'
 import { useState } from 'react'
-import { Routes, Route } from 'react-router'
+import { Routes, Route, useLocation } from 'react-router'
 import Header from './components/Header'
 import NavBar from './components/NavBar'
 import WelcomeScreen from './components/WelcomeScreen'
@@ -13,40 +13,82 @@ import PoliticianList from './components/PoliticianList'
 import Footer from './components/Footer'
 
 function App() {
-    const [policyChoice, setPolicyChoice] = useState(['', '', '', '', ''])
-    const [zipcode, setZipcode] = useState('')
-  return (
-    <>
-      <Header />
-      <NavBar />
+  const [policyChoice, setPolicyChoice] = useState(['', '', '', '', ''])
+  const [zipcode, setZipcode] = useState('')
+  const [username, setUsername] = useState('')
+  const [password, setPassword] = useState('')
+  const [confirmPassword, setConfirmPassword] = useState('')
+  
+  const handleLogout = () => {
+    setPolicyChoice(['', '', '', '', ''])
+    setZipcode('')
+    setUsername('')
+    setPassword('')
+  }
 
-      <Routes>
-        <Route path="/" element={<WelcomeScreen />} />
-        <Route path="/login" element={<LoginScreen isNewUser={false} />} />
-        <Route path="/register" element={<LoginScreen isNewUser={true} />} />
-        <Route path="/policy-address-form" element={<PolicyAddressForm 
-          policyChoice={policyChoice}
-          setPolicyChoice={setPolicyChoice}
-          zipcode={zipcode}
-          setZipcode={setZipcode}
-          candidateData={candidateData}/>} 
-        />
-        <Route path="/dashboard" element={<VoterDashboard 
-          policyChoice={policyChoice}
-          zipcode={zipcode}
-          candidateData={candidateData}
-        />} />
-        <Route path="/politician-list" element={<PoliticianList 
-          policyChoice={policyChoice}
-          zipcode={zipcode}
-          candidateData={candidateData}/>} 
-        />
-        <Route path="/politician-card/:id" element={<PoliticianCard 
-          policyChoice={policyChoice}
-          candidateData={candidateData}/>} 
-        />
-      </Routes>
-      
+  const location = useLocation()
+  const showHeaderAndNav = location.pathname !== '/'
+
+  return (
+    
+    <>
+      {showHeaderAndNav && (
+        <div className='sticky-top'>
+          <Header />
+          <NavBar handleLogout={handleLogout}/>
+        </div>
+      )}
+      <main className='main-content'>
+        <Routes>
+          <Route path="/" element={<WelcomeScreen />} />
+          <Route path="/login" element={
+            <LoginScreen 
+              isNewUser={false} 
+              username={username}
+              setUsername={setUsername}
+              password={password}
+              setPassword={setPassword}
+              confirmPassword={confirmPassword}
+              setConfirmPassword={setConfirmPassword} 
+            />} 
+          />
+          <Route path="/register" element={
+            <LoginScreen 
+              isNewUser={true}
+              username={username}
+              setUsername={setUsername}
+              password={password}
+              setPassword={setPassword}
+              confirmPassword={confirmPassword}
+              setConfirmPassword={setConfirmPassword}            
+            />} 
+          />
+          <Route path="/policy-address-form" element={
+            <PolicyAddressForm
+              policyChoice={policyChoice}
+              setPolicyChoice={setPolicyChoice}
+              zipcode={zipcode}
+              setZipcode={setZipcode}
+              candidateData={candidateData}
+              username={username}
+            />} 
+          />
+          <Route path="/dashboard" element={<VoterDashboard 
+            policyChoice={policyChoice}
+            zipcode={zipcode}
+            candidateData={candidateData}
+          />} />
+          <Route path="/politician-list" element={<PoliticianList 
+            policyChoice={policyChoice}
+            zipcode={zipcode}
+            candidateData={candidateData}/>} 
+          />
+          <Route path="/politician-card/:id" element={<PoliticianCard 
+            policyChoice={policyChoice}
+            candidateData={candidateData}/>} 
+          />
+        </Routes>  
+      </main>
       <Footer />
     </>
   )

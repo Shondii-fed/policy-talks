@@ -1,0 +1,19 @@
+.policyFormContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.policyFormQuestion {
+    text-align: center;
+}
+
+.policyFormZipcode {
+    text-align: center;
+}
+
+.policyFormBtnContainer {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}

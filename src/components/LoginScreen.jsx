@@ -1,10 +1,15 @@
-import { useState } from 'react'
 import { Link, useNavigate } from 'react-router'
+import styles from './LoginScreen.module.css'
 
-const LoginScreen = ({ isNewUser = false }) => {
-    const [username, setUsername] = useState('')
-    const [password, setPassword] = useState('')
-    const [confirmPassword, setConfirmPassword] = useState('')
+const LoginScreen = ({ 
+    isNewUser = false, 
+    username, 
+    setUsername, 
+    password, 
+    setPassword, 
+    confirmPassword, 
+    setConfirmPassword
+}) => {
     const navigate = useNavigate()
 
     const handleSubmit = (e) => {
@@ -18,7 +23,7 @@ const LoginScreen = ({ isNewUser = false }) => {
     }
 
   return (
-    <main className='login-container'>
+    <main className={styles.loginContainer}>
         <h2>{isNewUser ? 'Create Account' : 'Welcome Back'}</h2>
         <form onSubmit={handleSubmit}>
             <label htmlFor='username'>
@@ -57,16 +62,18 @@ const LoginScreen = ({ isNewUser = false }) => {
                 />                
             </>
             )}
-            <button type='submit'>
-                {isNewUser ? 'Create Account' : 'Login'}
-            </button>
+            <div className={styles.loginBtnContainer}>
+                <button type='submit'>
+                    {isNewUser ? 'Create Account' : 'Login'}
+                </button>
+            </div>
         </form>
 
         <p>
             {isNewUser ? (
-                <>Already have an account? <Link to='/login'>Login</Link></>
+                <>Already have an account? <Link to='/login' className='link'>Login</Link></>
             ) : (
-                <>First time here? <Link to='/register'>Create an account</Link></>
+                <>First time here? <Link to='/register' className='link'>Create an account</Link></>
             )}
         </p>
     </main>

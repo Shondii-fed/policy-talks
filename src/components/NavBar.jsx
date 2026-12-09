@@ -1,11 +1,12 @@
 import { NavLink } from "react-router"
 
-const NavBar = () => {
+const NavBar = ({ handleLogout }) => {
   return (
-    <nav className='nav-container'>
-        <NavLink to="/dashboard">Voter Dashboard</NavLink>
-        <NavLink to="/policy-address-form">Policy Address Form</NavLink>
-        <NavLink to="/politician-list">Politician List</NavLink>
+    <nav>
+        <NavLink to="/dashboard" className='link'>Dashboard</NavLink>
+        <NavLink to="/policy-address-form" className='link'>Policy Form</NavLink>
+        <NavLink to="/politician-list" className='link'>Politician List</NavLink>
+        <NavLink to="/login" onClick={handleLogout} className='link'>Logout</NavLink>
     </nav>
   )
 }

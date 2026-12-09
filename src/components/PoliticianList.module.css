@@ -1,0 +1,63 @@
+.politicianListGrid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    width: 100%;
+    margin: 1.5em 0;
+}
+
+.politicianContainer {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.75em;
+    border: 1px solid var(--color-border);
+    border-radius: 1em;
+    box-shadow:  .15em .15em .5em var(--color-primary);
+    box-sizing: border-box;
+}
+
+.politicianListImage {
+    width: 100px;
+    border-radius: 1em;
+}
+
+.linkPoliticianName {
+    text-decoration: none;
+}
+
+.linkPoliticianName:hover {
+    color: var(--color-primary-hover);
+}
+
+.politicianListPercent {
+    font-weight: 900;
+    font-size: 1.5em;
+    color: var(--color-accent);
+    text-shadow: .1em .1em black;
+}
+
+/* MEDIA QUERIES */
+
+/* TABLET */
+@media (min-width: 768px) {
+    .politicianListGrid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .politicianContainer {
+        width: 100%;
+        height: 100%;
+    }
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+    .politicianListGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
