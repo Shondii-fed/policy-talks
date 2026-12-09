@@ -57,7 +57,7 @@
 
 /* DESKTOP */
 @media (min-width: 1024px) {
-    .politicianContainer {
+    .politicianListGrid {
         grid-template-columns: repeat(3, 1fr);
     }
 }
