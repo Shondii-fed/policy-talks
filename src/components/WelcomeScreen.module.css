@@ -20,7 +20,7 @@
     width: 20em;
     height: auto;
     display: block;
-    margin: 0;
+    margin: 0 auto;
     padding: 0;
     animation: slidDownFromTop 2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 
@@ -36,4 +36,23 @@
         animation: none;
         transition: none;
     }
+}
+
+/* MEDIA QUERIES */
+
+/* TABLET */
+@media (min-width: 768px) {
+    .policyLogo {
+        width: 35em;
+    }
+    
+    .btnGroup {
+        justify-content: center;
+        gap: 4em;
+    }
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+
 }

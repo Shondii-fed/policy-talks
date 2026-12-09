@@ -160,6 +160,10 @@ button:hover {
     .main-content, #root {
         max-width: 740px;
     }
+
+    p, h1, h2, h3, h4 {
+        text-align: center;
+    }
 }
 
 /* DESKTOP */
