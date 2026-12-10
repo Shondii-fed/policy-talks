@@ -50,7 +50,9 @@ function App() {
               password={password}
               setPassword={setPassword}
               confirmPassword={confirmPassword}
-              setConfirmPassword={setConfirmPassword} 
+              setConfirmPassword={setConfirmPassword}
+              validationErrors={validationErrors}
+              setValidationErrors={setValidationErrors}               
             />} 
           />
           <Route path="/register" element={
