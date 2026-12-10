@@ -18,6 +18,7 @@ function App() {
   const [username, setUsername] = useState('')
   const [password, setPassword] = useState('')
   const [confirmPassword, setConfirmPassword] = useState('')
+  const [validationErrors, setValidationErrors] = useState([])
   
   const handleLogout = () => {
     setPolicyChoice(['', '', '', '', ''])
@@ -60,7 +61,9 @@ function App() {
               password={password}
               setPassword={setPassword}
               confirmPassword={confirmPassword}
-              setConfirmPassword={setConfirmPassword}            
+              setConfirmPassword={setConfirmPassword}
+              validationErrors={validationErrors}
+              setValidationErrors={setValidationErrors}            
             />} 
           />
           <Route path="/policy-address-form" element={
@@ -71,6 +74,8 @@ function App() {
               setZipcode={setZipcode}
               candidateData={candidateData}
               username={username}
+              validationErrors={validationErrors}
+              setValidationErrors={setValidationErrors}
             />} 
           />
           <Route path="/dashboard" element={<VoterDashboard 

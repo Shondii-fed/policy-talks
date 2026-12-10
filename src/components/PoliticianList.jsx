@@ -2,6 +2,7 @@ import { Link } from 'react-router'
 import { getPolicyMatch } from '../utils/getPolicyMatch'
 import styles from './PoliticianList.module.css'
 
+
 const PoliticianList = ({ policyChoice = [], zipcode = '', candidateData = [] }) => {
   const activePolicies = policyChoice.filter(Boolean)
 
