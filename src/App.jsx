@@ -10,6 +10,7 @@ import PolicyAddressForm from './components/PolicyAddressForm'
 import VoterDashboard from './components/VoterDashboard'
 import PoliticianCard from './components/PoliticianCard'
 import PoliticianList from './components/PoliticianList'
+import About from './components/About'
 import Footer from './components/Footer'
 
 function App() {
@@ -94,6 +95,7 @@ function App() {
             policyChoice={policyChoice}
             candidateData={candidateData}/>} 
           />
+          <Route path='/about' element={<About />} />
         </Routes>  
       </main>
       <Footer />

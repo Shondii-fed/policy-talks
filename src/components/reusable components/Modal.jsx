@@ -29,7 +29,7 @@ const Modal = ({ isOpen, onClose, title, children }) => {
             onClick={handleBackdropClick}
         >
             <aside className={styles.modalContent}>
-                <header className={styles.modalHeader}>
+                <div className={styles.modalHeader}>
                     {title && <h3>{title}</h3>}
                     <button
                         type='button'
@@ -39,15 +39,15 @@ const Modal = ({ isOpen, onClose, title, children }) => {
                     >
                         ✕
                     </button>
-                </header>
+                </div>
 
-                <body className={styles.modalBody}>{children}</body>
+                <div className={styles.modalBody}>{children}</div>
 
-                <footer className={styles.modalFooter}>
+                <div className={styles.modalFooter}>
                     <button type='button' onClick={onClose}>
                         Got It
                     </button>
-                </footer>
+                </div>
             </aside>
         </dialog>
   )

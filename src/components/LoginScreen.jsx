@@ -44,7 +44,7 @@ const LoginScreen = ({
             </label>
             <input
                 id='username'
-                text='text'
+                type='text'
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
                 required

@@ -2,7 +2,7 @@
     width: 90%;
     max-width: 420px;
     padding: 0;
-    border: 2px solid var(--color-border);
+    border: 2px solid var(--color-primary);
     border-top: .35em solid var(--color-crimson);
     border-radius: 1em;
     background-color: var(--color-surface);
