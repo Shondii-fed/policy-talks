@@ -23,7 +23,7 @@ const PolicyAddressForm = ({
         const trimmedZip = zipcode.trim()
         const selectedPolicies = policyChoice.filter(Boolean)
 
-
+        /* Regex for must have 5 digits */
         if (!/^\d{5}$/.test(trimmedZip)) {
             errors.push('Enter a valid 5-digit code.')
         } else if (!ZIP_LOOKUP[trimmedZip]) {

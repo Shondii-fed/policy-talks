@@ -20,6 +20,7 @@ const LoginScreen = ({
         e.preventDefault()
 
         const errors = []
+        /* Regex password validation to a-z A-Z 0-9 and @$!%?& special characters */
         const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z\d\s])\S{8,64}$/
 
         if (!passwordRegex.test(password)) {
@@ -93,7 +94,6 @@ const LoginScreen = ({
                 ))}
             </ul>
         </Modal>
-
         <p>
             {isNewUser ? (
                 <>Already have an account? <Link to='/login' className='link'>Login</Link></>

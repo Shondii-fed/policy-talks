@@ -1,5 +1,6 @@
 import { getPolicyMatch } from "./getPolicyMatch";
 
+/* Filters candidates by zipcode and then maps their policies and policies that match to user policyChoice. Finally filters and sort based off policy match score. */
 export const getMatchedCandidates = (candidateData = [],  zipcode = '', policyChoice = []) => {
     const activePolicies = policyChoice.filter(Boolean)
 

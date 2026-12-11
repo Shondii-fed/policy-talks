@@ -26,6 +26,7 @@ function App() {
     setZipcode('')
     setUsername('')
     setPassword('')
+    setConfirmPassword('')
   }
 
   const location = useLocation()
