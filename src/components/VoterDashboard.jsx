@@ -1,25 +1,16 @@
-import { getPolicyMatch } from "../utils/getPolicyMatch"
 import { ZIP_LOOKUP } from "../data/districtLookup"
 import { Link } from "react-router"
+import PoliticianSummaryCard from "./reusable components/PoliticianSummaryCard"
 import styles from './VoterDashboard.module.css'
+import { getMatchedCandidates } from "../utils/getMatchedCandidates"
 
 const VoterDashboard = ({ policyChoice = [], zipcode = '', candidateData = [] }) => {
-    const activePolicies = policyChoice.filter(Boolean)
     const voterDistrict = ZIP_LOOKUP[zipcode]?.district || "District not found."
     const voterPollingStation = ZIP_LOOKUP[zipcode]?.pollingStation || 
         "Enter a valid ZIP code to view your polling station."
     
-    const chosenCandidates = candidateData
-      .filter((candidate) => candidate.districts.includes(zipcode))
-      .map((candidate) => {
-        const { percent, matchedPolicies } = getPolicyMatch(
-          activePolicies, candidate.policyPriorities)
-        
-        return { ...candidate, percent, matchedPolicies }
-      })
-      .filter((candidate) => candidate.percent > 0)
-      .sort((a, b) => b.percent - a.percent)
-    
+    const chosenCandidates = getMatchedCandidates(candidateData, zipcode, policyChoice)
+
     const challengers = chosenCandidates.filter((candidate) => 
         candidate.role.toLowerCase() === "challenger")
     const incumbents = chosenCandidates.filter((candidate) => 
@@ -33,22 +24,7 @@ const VoterDashboard = ({ policyChoice = [], zipcode = '', candidateData = [] })
         return (
             <div className={styles.dashboardGrid}>
                 {list.slice(0, limit).map((candidate) => (
-                    <div className={styles.dashboardPoliticianContainer} key={candidate.id}>
-                        <img
-                            className={styles.dashboardPoliticianImage} 
-                            src={candidate.portraitImage} 
-                            alt={`Portrait of ${candidate.name}.`} />
-                        <h3>
-                            <Link
-                                className={styles.dashboardPoliticianNameLink} 
-                                to={`/politician-card/${candidate.id}`}
-                            >
-                                {candidate.name}
-                            </Link>
-                        </h3>
-                        <p>{candidate.matchedPolicies[0]}</p>
-                        <p className={styles.dashboardPoliticianPercent}>{candidate.percent}%</p>
-                    </div>
+                    <PoliticianSummaryCard key={candidate.id} candidate={candidate} />
                 ))}
             </div>
         )
