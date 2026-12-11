@@ -1,5 +1,7 @@
 import { Link, useNavigate } from 'react-router'
 import styles from './LoginScreen.module.css'
+import Modal from './reusable components/Modal'
+
 
 const LoginScreen = ({ 
     isNewUser = false, 
@@ -8,15 +10,27 @@ const LoginScreen = ({
     password, 
     setPassword, 
     confirmPassword, 
-    setConfirmPassword
+    setConfirmPassword,
+    validationErrors,
+    setValidationErrors
 }) => {
     const navigate = useNavigate()
 
     const handleSubmit = (e) => {
         e.preventDefault()
 
-        if (isNewUser && password !== confirmPassword) {
-            alert('Passwords do not match')
+        const errors = []
+        /* Regex password validation to a-z A-Z 0-9 and @$!%?& special characters */
+        const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z\d\s])\S{8,64}$/
+
+        if (!passwordRegex.test(password)) {
+            errors.push('Password must be at least 8 characters and include an uppercase letter, lowercase letter, number, and special character (@$!%*?&).')
+        } else if (isNewUser && password !== confirmPassword) {
+            errors.push('Passwords do not match')
+        }
+
+        if (errors.length > 0) {
+            setValidationErrors(errors)
             return
         }
         navigate(isNewUser ? '/policy-address-form' : '/dashboard')
@@ -31,7 +45,7 @@ const LoginScreen = ({
             </label>
             <input
                 id='username'
-                text='text'
+                type='text'
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
                 required
@@ -68,7 +82,18 @@ const LoginScreen = ({
                 </button>
             </div>
         </form>
-
+        <Modal
+            isOpen={validationErrors.length > 0}
+            onClose={() => setValidationErrors([])}
+            title='Please Check Your Login Details'
+        >
+            <p>Fix the following to {isNewUser ? 'create an account' : 'login:'}</p>
+            <ul>
+                {validationErrors.map((err, index) => (
+                    <li key={index}>{err}</li>
+                ))}
+            </ul>
+        </Modal>
         <p>
             {isNewUser ? (
                 <>Already have an account? <Link to='/login' className='link'>Login</Link></>

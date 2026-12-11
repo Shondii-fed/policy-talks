@@ -1,8 +1,11 @@
+import NavBar from "./NavBar"
+
 const Footer = () => {
   return (
     <div className='footer-container'>
         <footer className='footer'>
-            {`${new Date().getFullYear()} Policy Talks`}
+          &copy;{`${new Date().getFullYear()} PolicyTALKS`}
+          <NavBar />
         </footer>
     </div>
   )

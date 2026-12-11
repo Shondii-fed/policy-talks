@@ -10,6 +10,7 @@ import PolicyAddressForm from './components/PolicyAddressForm'
 import VoterDashboard from './components/VoterDashboard'
 import PoliticianCard from './components/PoliticianCard'
 import PoliticianList from './components/PoliticianList'
+import About from './components/About'
 import Footer from './components/Footer'
 
 function App() {
@@ -18,12 +19,14 @@ function App() {
   const [username, setUsername] = useState('')
   const [password, setPassword] = useState('')
   const [confirmPassword, setConfirmPassword] = useState('')
+  const [validationErrors, setValidationErrors] = useState([])
   
   const handleLogout = () => {
     setPolicyChoice(['', '', '', '', ''])
     setZipcode('')
     setUsername('')
     setPassword('')
+    setConfirmPassword('')
   }
 
   const location = useLocation()
@@ -49,7 +52,9 @@ function App() {
               password={password}
               setPassword={setPassword}
               confirmPassword={confirmPassword}
-              setConfirmPassword={setConfirmPassword} 
+              setConfirmPassword={setConfirmPassword}
+              validationErrors={validationErrors}
+              setValidationErrors={setValidationErrors}               
             />} 
           />
           <Route path="/register" element={
@@ -60,7 +65,9 @@ function App() {
               password={password}
               setPassword={setPassword}
               confirmPassword={confirmPassword}
-              setConfirmPassword={setConfirmPassword}            
+              setConfirmPassword={setConfirmPassword}
+              validationErrors={validationErrors}
+              setValidationErrors={setValidationErrors}            
             />} 
           />
           <Route path="/policy-address-form" element={
@@ -71,6 +78,8 @@ function App() {
               setZipcode={setZipcode}
               candidateData={candidateData}
               username={username}
+              validationErrors={validationErrors}
+              setValidationErrors={setValidationErrors}
             />} 
           />
           <Route path="/dashboard" element={<VoterDashboard 
@@ -87,6 +96,7 @@ function App() {
             policyChoice={policyChoice}
             candidateData={candidateData}/>} 
           />
+          <Route path='/about' element={<About />} />
         </Routes>  
       </main>
       <Footer />

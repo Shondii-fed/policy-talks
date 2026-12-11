@@ -1,3 +1,4 @@
+/* Compares the selectedPolicies chosen by user versus the candidates policy. Creates the percent based off the matched policies length divided by selected policies. */
 export const getPolicyMatch = (selectedPolicies, candidatePolicies) => {
     const matchedPolicies = selectedPolicies.filter((policy) =>
         candidatePolicies.includes(policy)
