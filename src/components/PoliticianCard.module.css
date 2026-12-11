@@ -10,8 +10,13 @@
 }
 
 .politicianCardImage {
-    width: 100px;
-    border-radius: 1em;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--color-primary);
+  display: block;
+  margin: 0 auto 0.5rem auto;
 }
 
 p, h3, h4 {
