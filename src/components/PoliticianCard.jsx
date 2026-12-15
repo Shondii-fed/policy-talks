@@ -25,7 +25,7 @@ const PoliticianCard = ({ candidateData, policyChoice }) => {
     <section className={styles.politicianCardContainer}>
         <img 
             className={styles.politicianCardImage}
-            src={candidate.portraitImage} 
+            src={`${import.meta.env.BASE_URL}${candidate.portraitImage}`} 
             alt={`${candidate.role} ${candidate.name} portrait.`}
         />
         <h3>{candidate.name}</h3>

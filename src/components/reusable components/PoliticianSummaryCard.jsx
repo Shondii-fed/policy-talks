@@ -6,7 +6,7 @@ const PoliticianSummaryCard = ({ candidate, showProfileLink = false }) => {
     <div className={styles.cardContainer}>
         <img
             className={styles.portraitImage}
-            src={candidate.portraitImage}
+            src={`${import.meta.env.BASE_URL}${candidate.portraitImage}`}
             alt={`Portrait of ${candidate.name}`}
         />
         <h3>
