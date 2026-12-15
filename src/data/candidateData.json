@@ -11,7 +11,7 @@
       "Clean Energy & Grid Reliability",
       "Affordable Housing"
     ],
-    "portraitImage": "images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-02",
@@ -25,7 +25,7 @@
       "Public Safety & Community Policing",
       "Small Business Support"
     ],
-    "portraitImage": "images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-03",
@@ -39,7 +39,7 @@
       "Veterans & Military Families",
       "Public Education & Workforce Training"
     ],
-    "portraitImage": "images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-04",
@@ -53,7 +53,7 @@
       "Broadband & Digital Access",
       "Tax Reform & Cost of Living"
     ],
-    "portraitImage": "images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-05",
@@ -67,7 +67,7 @@
       "Public Education & Workforce Training",
       "Senior Care & Accessibility"
     ],
-    "portraitImage": "images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-06",
@@ -81,7 +81,7 @@
       "Tax Reform & Cost of Living",
       "Public Safety & Community Policing"
     ],
-    "portraitImage": "images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-07",
@@ -95,7 +95,7 @@
       "Public Transit & Infrastructure",
       "Affordable Housing"
     ],
-    "portraitImage": "images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-08",
@@ -109,7 +109,7 @@
       "Healthcare Access & Affordability",
       "Public Education & Workforce Training"
     ],
-    "portraitImage": "images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-09",
@@ -123,7 +123,7 @@
       "Small Business Support",
       "Public Education & Workforce Training"
     ],
-    "portraitImage": "images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-10",
@@ -137,7 +137,7 @@
       "Clean Energy & Grid Reliability",
       "Tax Reform & Cost of Living"
     ],
-    "portraitImage": "images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-11",
@@ -151,7 +151,7 @@
       "Broadband & Digital Access",
       "Affordable Housing"
     ],
-    "portraitImage": "images.unsplash.com/photo-1598550874175-4d0ef436c909?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1598550874175-4d0ef436c909?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-12",
@@ -165,7 +165,7 @@
       "Veterans & Military Families",
       "Senior Care & Accessibility"
     ],
-    "portraitImage": "images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-13",
@@ -179,7 +179,7 @@
       "Public Transit & Infrastructure",
       "Tax Reform & Cost of Living"
     ],
-    "portraitImage": "images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-14",
@@ -193,7 +193,7 @@
       "Small Business Support",
       "Senior Care & Accessibility"
     ],
-    "portraitImage": "images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-15",
@@ -207,7 +207,7 @@
       "Small Business Support",
       "Clean Energy & Grid Reliability"
     ],
-    "portraitImage": "images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-16",
@@ -221,7 +221,7 @@
       "Public Education & Workforce Training",
       "Broadband & Digital Access"
     ],
-    "portraitImage": "images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-17",
@@ -235,7 +235,7 @@
       "Healthcare Access & Affordability",
       "Public Transit & Infrastructure"
     ],
-    "portraitImage": "images.unsplash.com/photo-1548142813-c348350df52b?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1548142813-c348350df52b?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-18",
@@ -249,7 +249,7 @@
       "Public Transit & Infrastructure",
       "Tax Reform & Cost of Living"
     ],
-    "portraitImage": "images.unsplash.com/photo-1504257432389-52343af06ae3?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1504257432389-52343af06ae3?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-19",
@@ -263,7 +263,7 @@
       "Broadband & Digital Access",
       "Public Safety & Community Policing"
     ],
-    "portraitImage": "images.unsplash.com/photo-1567532939604-b6b5b0db2604?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?auto=format&fit=crop&w=400&q=80"
   },
   {
     "id": "cand-20",
@@ -277,6 +277,6 @@
       "Affordable Housing",
       "Public Safety & Community Policing"
     ],
-    "portraitImage": "images.unsplash.com/photo-1513956589380-bad6acb9b9d4?auto=format&fit=crop&w=400&q=80"
+    "portraitImage": "https://images.unsplash.com/photo-1513956589380-bad6acb9b9d4?auto=format&fit=crop&w=400&q=80"
   }
 ]
